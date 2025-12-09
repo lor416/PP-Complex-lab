@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Библиотекарь</title>
+</head>
+<body>
+<div style="padding: 20px;">
+    <h1>👨‍💼 Панель библиотекаря</h1>
+    <p>Вы вошли как: <strong th:text="${user.username}"></strong></p>
+    <p>Роль: <strong th:text="${user.role}"></strong></p>
+
+    <h3>Доступные действия:</h3>
+    <ul>
+        <li>Добавить книгу</li>
+        <li>Удалить книгу</li>
+        <li>Просмотреть всех пользователей</li>
+    </ul>
+
+    <a href="/auth/logout">Выйти</a> |
+    <a href="/">На главную</a>
+</div>
+</body>
+</html>

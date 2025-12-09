@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Посетитель</title>
+</head>
+<body>
+<div style="padding: 20px;">
+    <h1>👤 Панель посетителя</h1>
+    <p>Вы вошли как: <strong th:text="${user.username}"></strong></p>
+    <p>Роль: <strong th:text="${user.role}"></strong></p>
+
+    <h3>Доступные действия:</h3>
+    <ul>
+        <li>Просмотреть книги</li>
+        <li>Взять книгу</li>
+        <li>Вернуть книгу</li>
+    </ul>
+
+    <a href="/auth/logout">Выйти</a> |
+    <a href="/">На главную</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<users>
+    <user>
+        <username>admin</username>
+        <password>admin</password>
+        <role>LIBRARIAN</role>
+    </user>
+    <user>
+        <username>user</username>
+        <password>user</password>
+        <role>VISITOR</role>
+    </user>
+</users>
